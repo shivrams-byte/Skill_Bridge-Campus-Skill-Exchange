@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Existing Skill (or type new below)"
+        android:textColor="@color/sb_text_secondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spDialogSkill"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp" />
+
+    <EditText
+        android:id="@+id/etCustomSkillName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Custom skill name (if 'Other / New' selected)"
+        android:inputType="textCapWords" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Category (for new skill)"
+        android:textColor="@color/sb_text_secondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spDialogCategory"
+        android:layout_width="match_parent"
+        android:layout_height="44dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Proficiency Level"
+        android:textColor="@color/sb_text_secondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spDialogProficiency"
+        android:layout_width="match_parent"
+        android:layout_height="44dp" />
+
+    <EditText
+        android:id="@+id/etSkillNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Experience or learning goal note (optional)"
+        android:inputType="textCapSentences" />
+</LinearLayout>

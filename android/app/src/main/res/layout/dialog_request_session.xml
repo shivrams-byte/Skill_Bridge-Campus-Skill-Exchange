@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Skill to Learn"
+        android:textColor="@color/sb_text_secondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spRequestSkill"
+        android:layout_width="match_parent"
+        android:layout_height="44dp" />
+
+    <EditText
+        android:id="@+id/etProposedTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Proposed Date &amp; Time (e.g. 2026-12-18 16:30)"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etDurationMinutes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Duration in minutes (15 - 180)"
+        android:inputType="number"
+        android:text="30" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Session Mode"
+        android:textColor="@color/sb_text_secondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spRequestMode"
+        android:layout_width="match_parent"
+        android:layout_height="44dp" />
+
+    <EditText
+        android:id="@+id/etRequestNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Topic or question note for the mentor"
+        android:inputType="textCapSentences" />
+</LinearLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Day of Week"
+        android:textColor="@color/sb_text_secondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spAvailDay"
+        android:layout_width="match_parent"
+        android:layout_height="44dp" />
+
+    <EditText
+        android:id="@+id/etAvailStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Start Time (HH:mm, e.g. 16:00)"
+        android:text="16:00" />
+
+    <EditText
+        android:id="@+id/etAvailEnd"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="End Time (HH:mm, e.g. 18:00)"
+        android:text="18:00" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Preferred Mode"
+        android:textColor="@color/sb_text_secondary"
+        android:textSize="12sp" />
+
+    <Spinner
+        android:id="@+id/spAvailMode"
+        android:layout_width="match_parent"
+        android:layout_height="44dp" />
+</LinearLayout>

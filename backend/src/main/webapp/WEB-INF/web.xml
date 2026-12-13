@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>SkillBridge Campus Peer Learning API</display-name>
+
+    <!-- Bootstrap SQLite database, demo seed data, and background worker threads -->
+    <listener>
+        <listener-class>com.skillbridge.util.AppBootstrapListener</listener-class>
+    </listener>
+
+    <!-- Authentication & Security Filter -->
+    <filter>
+        <filter-name>AuthFilter</filter-name>
+        <filter-class>com.skillbridge.security.AuthFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>AuthFilter</filter-name>
+        <url-pattern>/api/*</url-pattern>
+    </filter-mapping>
+
+    <!-- Health Check Servlet -->
+    <servlet>
+        <servlet-name>HealthServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.HealthServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>HealthServlet</servlet-name>
+        <url-pattern>/api/health</url-pattern>
+    </servlet-mapping>
+
+    <!-- Authentication Servlet -->
+    <servlet>
+        <servlet-name>AuthServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.AuthServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AuthServlet</servlet-name>
+        <url-pattern>/api/auth/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Users & Availability Servlet -->
+    <servlet>
+        <servlet-name>UserServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.UserServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UserServlet</servlet-name>
+        <url-pattern>/api/users/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Skills Catalog Servlet -->
+    <servlet>
+        <servlet-name>SkillServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.SkillServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SkillServlet</servlet-name>
+        <url-pattern>/api/skills</url-pattern>
+        <url-pattern>/api/skills/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- User Skills Servlet -->
+    <servlet>
+        <servlet-name>UserSkillServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.UserSkillServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UserSkillServlet</servlet-name>
+        <url-pattern>/api/user-skills</url-pattern>
+        <url-pattern>/api/user-skills/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Smart Skill Matching Servlet -->
+    <servlet>
+        <servlet-name>MatchServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.MatchServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MatchServlet</servlet-name>
+        <url-pattern>/api/matches</url-pattern>
+    </servlet-mapping>
+
+    <!-- Learning Requests Servlet -->
+    <servlet>
+        <servlet-name>RequestServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.RequestServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RequestServlet</servlet-name>
+        <url-pattern>/api/requests</url-pattern>
+        <url-pattern>/api/requests/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Sessions & Reviews Servlet -->
+    <servlet>
+        <servlet-name>SessionServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.SessionServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SessionServlet</servlet-name>
+        <url-pattern>/api/sessions</url-pattern>
+        <url-pattern>/api/sessions/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Skill Minutes Wallet Servlet -->
+    <servlet>
+        <servlet-name>WalletServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.WalletServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>WalletServlet</servlet-name>
+        <url-pattern>/api/wallet/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Digital Skill Passport & Analytics Servlet -->
+    <servlet>
+        <servlet-name>AnalyticsServlet</servlet-name>
+        <servlet-class>com.skillbridge.servlet.AnalyticsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AnalyticsServlet</servlet-name>
+        <url-pattern>/api/analytics/*</url-pattern>
+    </servlet-mapping>
+</web-app>
