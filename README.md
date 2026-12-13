@@ -93,6 +93,11 @@ cd backend && mvn test package
 cd android
 ~/.local/share/skillbridge-tools/gradle-8.9/bin/gradle testDebugUnitTest lintDebug assembleDebug
 ```
+5. Launch the Android Emulator:
+
+```bash
+~/Library/Android/sdk/emulator/emulator -avd SkillBridge_API34
+```
 
 ---
 
