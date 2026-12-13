@@ -13,12 +13,11 @@ sqlite3 "$DB_FILE" < "$ROOT_DIR/Database/schema.sql"
 echo "Seeding SkillBridge demo data using backend DatabaseSeeder..."
 cd "$ROOT_DIR/backend"
 mvn -q test-compile exec:java \
-  -Dexec.mainClass="com.skillbridge.util.DatabaseSeeder" \
+  -Dexec.mainClass="com.skillbridge.util.AppBootstrap\$DatabaseSeeder" \
   -Dexec.args="$DB_FILE" 2>/dev/null || {
-    # Fallback classpath execution directly from compiled classes + dependency jars
     mvn -q dependency:build-classpath -Dmdep.outputFile=/tmp/sb_cp.txt
     CP="target/classes:$(cat /tmp/sb_cp.txt)"
-    java -cp "$CP" com.skillbridge.util.DatabaseSeeder "$DB_FILE"
+    java -cp "$CP" 'com.skillbridge.util.AppBootstrap$DatabaseSeeder' "$DB_FILE"
     rm -f /tmp/sb_cp.txt
 }
 

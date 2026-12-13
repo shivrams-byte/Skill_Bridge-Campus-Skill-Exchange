@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette -->
+    <color name="sb_primary">#1565C0</color>
+    <color name="sb_primary_dark">#0D47A1</color>
+    <color name="sb_primary_light">#E3F2FD</color>
+    <color name="sb_accent">#1E88E5</color>
+    <color name="sb_background">#F4F7FC</color>
+    <color name="sb_surface">#FFFFFF</color>
+    <color name="sb_border">#DCE6F4</color>
+    <color name="sb_text_primary">#0F172A</color>
+    <color name="sb_text_secondary">#475569</color>
+    <color name="sb_text_muted">#64748B</color>
+    <color name="sb_success">#1B873F</color>
+    <color name="sb_success_bg">#E6F4EA</color>
+    <color name="sb_warning">#B45309</color>
+    <color name="sb_warning_bg">#FEF3C7</color>
+    <color name="sb_error">#C62828</color>
+    <color name="sb_error_bg">#FDECEA</color>
+    <color name="sb_white">#FFFFFF</color>
+
+    <!-- Strings -->
+    <string name="app_name">SkillBridge</string>
+    <string name="app_tagline">Intelligent Campus Skill Exchange</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_profile">Profile</string>
+    <string name="skill_minutes_unit">Skill Minutes</string>
+
+    <!-- Themes -->
+    <style name="Theme.SkillBridge" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/sb_primary</item>
+        <item name="colorPrimaryVariant">@color/sb_primary_dark</item>
+        <item name="colorOnPrimary">@color/sb_white</item>
+        <item name="colorSecondary">@color/sb_accent</item>
+        <item name="colorOnSecondary">@color/sb_white</item>
+        <item name="android:colorBackground">@color/sb_background</item>
+        <item name="colorSurface">@color/sb_surface</item>
+        <item name="colorOnSurface">@color/sb_text_primary</item>
+        <item name="android:statusBarColor">@color/sb_primary_dark</item>
+    </style>
+
+    <style name="Theme.SkillBridge.Splash" parent="Theme.SkillBridge">
+        <item name="android:windowBackground">@color/sb_primary</item>
+        <item name="android:statusBarColor">@color/sb_primary</item>
+    </style>
+
+    <style name="SkillBridgeCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/sb_surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeColor">@color/sb_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+</resources>

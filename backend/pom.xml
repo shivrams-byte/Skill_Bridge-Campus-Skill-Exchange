@@ -68,6 +68,14 @@
 
     <build>
         <finalName>skillbridge</finalName>
+        <resources>
+            <resource>
+                <directory>${project.basedir}/../Database</directory>
+                <includes>
+                    <include>schema.sql</include>
+                </includes>
+            </resource>
+        </resources>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

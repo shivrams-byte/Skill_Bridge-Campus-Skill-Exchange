@@ -17,7 +17,7 @@
   - Teaching 1 minute earns 1 Skill Minute; learning 1 minute costs 1 Skill Minute.
   - Credits transfer atomically **only after both learner and mentor confirm completion**, protected by `BEGIN IMMEDIATE` transactions, rollback on insufficient balance, unique `event_key` ledger rows, and database triggers blocking cancelled sessions.
 - **Digital Skill Passport & Analytics**: Streams-powered teaching/learning summary, category activity bar chart, top campus mentors, popular skills, and earned achievement badges.
-- **Optional Lab 10 TCP Peer Chat Extension**: Standalone `CampusChatServer` and `CampusChatClient` in `com.skillbridge.socket`.
+- **Optional Lab 10 TCP Peer Chat Extension**: Standalone `CampusChatExtension.CampusChatServer` and `CampusChatExtension.CampusChatClient` in `com.skillbridge.socket`.
 
 ---
 
@@ -32,25 +32,25 @@ skill_bridge/
 ├── backend/
 │   ├── pom.xml                  # Java 21 Maven WAR project
 │   ├── scripts/
-│   │   ├── run_backend.sh       # Builds WAR and deploys to Apache Tomcat 10.1
-│   │   └── stop_backend.sh      # Stops Tomcat cleanly
+│   │   └── backend.sh           # Builds WAR and starts/stops Apache Tomcat 10.1
 │   └── src/
 │       ├── main/java/com/skillbridge/
-│       │   ├── model/           # Person, StudentUser, Skill, UserSkill, MatchRecommendation, SkillPassport, etc.
-│       │   ├── exception/       # Custom exceptions (InvalidSkillException, InsufficientCreditException, etc.)
-│       │   ├── dao/             # SQLite JDBC DAOs with PreparedStatement & transactions
-│       │   ├── security/        # PasswordHasher, TokenService, AuthFilter
-│       │   ├── service/         # MatchStrategy, MatchingService, SessionService, AnalyticsService, BackgroundWorkerService
-│       │   ├── servlet/         # Jakarta Servlets returning JSON
-│       │   ├── util/            # JsonUtil, ValidationUtil, DatabaseSeeder, AppBootstrapListener
-│       │   └── socket/          # Optional Lab 10 TCP Socket chat server & client
+│       │   ├── model/           # Person, StudentUser, DomainModels (Skill, UserSkill, MatchRecommendation, SkillPassport, etc.)
+│       │   ├── exception/       # SkillBridgeException (InvalidSkillException, InsufficientCreditException, etc.)
+│       │   ├── dao/             # DatabaseManager, UserAndSkillDaos, SessionAndWalletDaos (JDBC)
+│       │   ├── security/        # AuthFilter (with PasswordHasher & TokenService)
+│       │   ├── service/         # MatchStrategy, MatchingService, CoreServices, SessionAndAnalyticsServices
+│       │   ├── servlet/         # BaseJsonServlet, AuthAndUserServlet, SkillAndMatchServlet, SessionAndWalletServlet
+│       │   ├── util/            # AppBootstrap (JsonUtil, ValidationUtil, DatabaseSeeder & listener)
+│       │   └── socket/          # CampusChatExtension (TCP Socket chat server & client)
 │       └── test/java/com/skillbridge/
 ├── android/                     # Android Studio Java + XML Material Design application
 └── docs/
     ├── LAB_MAPPING.md           # Java Labs 1–12 mapping for viva defense
     ├── API_DOCUMENTATION.md     # REST JSON endpoint specs
     ├── DATABASE_DESIGN.md       # Schema, rules & demo accounts
-    └── TESTING.md               # Verification commands and test results
+    ├── TESTING.md               # Verification commands and test results
+    └── screenshots/             # screens_overview_1.png & screens_overview_2.png (all 12 UI screens)
 ```
 
 ---
@@ -61,7 +61,10 @@ skill_bridge/
 
 ```bash
 # Option A: Build WAR, deploy to Tomcat 10.1, and start server on port 8080
-./backend/scripts/run_backend.sh
+./backend/scripts/backend.sh start
+
+# Stop Tomcat when finished
+./backend/scripts/backend.sh stop
 
 # Verify health endpoint
 curl http://localhost:8080/api/health
