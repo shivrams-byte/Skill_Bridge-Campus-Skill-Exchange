@@ -44,7 +44,7 @@ All demo accounts share password **`Student@123`** (stored solely as salted PBKD
 
 | Student | Email | USN | Dept & Sem | Teaches | Wants to Learn |
 |---|---|---|---|---|---|
-| Aarav Sharma | `aarav@campus.edu` | `1DS24CS001` | CSE Sem 4 | Core Java & OOP, SQL & DB Design | Python Programming, UI/UX Design |
+| Aarav Sharma | `shivrams@campus.edu` | `1DS24CS001` | CSE Sem 4 | Core Java & OOP, SQL & DB Design | Python Programming, UI/UX Design |
 | Diya Nair | `diya@campus.edu` | `1DS24AI014` | AIML Sem 4 | Python Programming, ML Basics | Core Java & OOP |
 | Rohan Verma | `rohan@campus.edu` | `1DS24IS022` | ISE Sem 4 | UI/UX Design & Figma, HTML/CSS & REST | Core Java & OOP |
 | Meera Kulkarni | `meera@campus.edu` | `1DS24CS035` | CSE Sem 6 | DSA, Discrete Math, Core Java & OOP | Prompt & LLM Engineering |

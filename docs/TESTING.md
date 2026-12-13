@@ -43,7 +43,8 @@ Observed results:
 
 Deployed `skillbridge.war` as `ROOT.war` via `./backend/scripts/run_backend.sh`:
 - `GET http://localhost:8080/api/health` -> `200 OK`, `registeredStudents: 6`, `scheduledSessionsTracked: 1`
-- `POST http://localhost:8080/api/auth/login` (`aarav@campus.edu` / `Student@123`) -> `200 OK` returning bearer token, sanitized `StudentUser`, and `CreditWallet` (`balance: 60`, `totalEarned: 30`, `totalSpent: 30`)
+- `POST http://localhost:8080/api/auth/login` (`shivrams@campus.edu` / `Student@123`) -> `200 OK` returning bearer token, sanitized `StudentUser`, and `CreditWallet` (`balance: 60`, `totalEarned: 30`, `totalSpent: 30`)
+- Verified live `app-debug.apk` on emulator (`SkillBridge_API34`) logged in as `shivrams@campus.edu`
 
 ---
 

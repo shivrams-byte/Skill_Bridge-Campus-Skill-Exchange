@@ -126,7 +126,7 @@ class ServletIntegrationTest {
 
         // 3. Login as seeded student Aarav
         HttpResponse<String> loginResp = post("/api/auth/login",
-                "{\"email\":\"aarav@campus.edu\",\"password\":\"Student@123\"}", null);
+                "{\"email\":\"shivrams@campus.edu\",\"password\":\"Student@123\"}", null);
         assertEquals(200, loginResp.statusCode());
         JsonObject loginData = JsonParser.parseString(loginResp.body()).getAsJsonObject().getAsJsonObject("data");
         String aaravToken = loginData.get("token").getAsString();

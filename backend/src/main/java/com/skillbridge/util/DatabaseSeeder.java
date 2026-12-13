@@ -59,7 +59,7 @@ public final class DatabaseSeeder {
         // 2. Seed 6 Demo Students (all use demo password "Student@123" stored as PBKDF2 hash)
         String demoHash = PasswordHasher.hashPassword("Student@123");
 
-        StudentUser aarav = seedUser(userDao, "Aarav Sharma", "aarav@campus.edu", "1DS24CS001", "CSE", 4,
+        StudentUser aarav = seedUser(userDao, "Aarav Sharma", "shivrams@campus.edu", "1DS24CS001", "CSE", 4,
                 "Java & Android enthusiast happy to mentor OOP and JDBC projects.", demoHash);
         StudentUser diyas = seedUser(userDao, "Diya Nair", "diya@campus.edu", "1DS24AI014", "AIML", 4,
                 "AIML sophomore building ML pipelines and Python tools.", demoHash);

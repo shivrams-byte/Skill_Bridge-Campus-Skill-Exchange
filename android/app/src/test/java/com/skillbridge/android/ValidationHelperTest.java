@@ -9,7 +9,7 @@ public class ValidationHelperTest {
 
     @Test
     public void emailValidationWorks() {
-        assertTrue(ValidationHelper.isValidEmail("aarav@campus.edu"));
+        assertTrue(ValidationHelper.isValidEmail("shivrams@campus.edu"));
         assertFalse(ValidationHelper.isValidEmail("not-an-email"));
         assertFalse(ValidationHelper.isValidEmail(""));
     }

@@ -53,7 +53,7 @@ public class LoginActivity extends AppCompatActivity {
 
         btnLogin.setOnClickListener(v -> attemptLogin());
         btnDemoFill.setOnClickListener(v -> {
-            etEmail.setText("aarav@campus.edu");
+            etEmail.setText("shivrams@campus.edu");
             etPassword.setText("Student@123");
             tvError.setVisibility(View.GONE);
         });

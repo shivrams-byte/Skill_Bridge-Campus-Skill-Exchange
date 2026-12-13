@@ -100,7 +100,7 @@ cd android
 
 All demo student accounts share the password **`Student@123`**:
 
-- `aarav@campus.edu` (Aarav Sharma — CSE Sem 4, `1DS24CS001`, teaches Core Java & SQL, learns Python & UI/UX)
+- `shivrams@campus.edu` (Aarav Sharma — CSE Sem 4, `1DS24CS001`, teaches Core Java & SQL, learns Python & UI/UX)
 - `diya@campus.edu` (Diya Nair — AIML Sem 4, `1DS24AI014`, teaches Python & ML, learns Core Java)
 - `rohan@campus.edu` (Rohan Verma — ISE Sem 4, `1DS24IS022`, teaches UI/UX & Web, learns Core Java)
 - `meera@campus.edu` (Meera Kulkarni — CSE Sem 6, `1DS24CS035`, teaches DSA, Discrete Math & Java)
