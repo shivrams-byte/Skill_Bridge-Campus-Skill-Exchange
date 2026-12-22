@@ -84,7 +84,7 @@ class SkillBridgeUnitAndDaoTest {
                 "Asha Rao", "asha@campus.edu", "1DS24CS010", "CSE", 3, "Secret@123", "Java learner");
 
         assertNotNull(result.get("token"));
-        StudentUser user = (StudentUser) result.get("user");
+        assertTrue(result.get("user") instanceof StudentUser);
         CreditWallet wallet = (CreditWallet) result.get("wallet");
         assertEquals(60, wallet.getBalance());
         assertEquals(1, wallet.getTransactions().size());
